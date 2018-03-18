@@ -19,3 +19,14 @@ Restart=on-failure
 WantedBy=multi-user.target
 
 ```
+
+Copy this file into your `/etc/systemd/system`, let's name it `webhook.service`
+
+Then 
+
+```sh
+  $ sudo systemctl enable webhook.service
+  $ sudo systemctl start webhook.service 
+  $ sudo systemctl status webhook.service
+
+``` 
