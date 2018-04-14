@@ -6,7 +6,7 @@ server {
   server_name yourdomain.com;
 
   # This part will point to your git-webhook-ci server
-  location = /webhook {
+  location /webhook {
     proxy_pass http://localhost:8081;
     proxy_set_header Host $host;
     # getting the visitor info
